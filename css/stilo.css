@@ -1,0 +1,29 @@
+.main-box {
+  background-color: #c1121f;
+  border-radius: 15px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  padding-left: 15 px;
+  padding-right: 20px;
+  text-align: center;
+  border: black solid;
+  margin-top: 50px;
+  margin-left: 100px;
+  margin-right: 100px;
+}
+
+.titulo {
+  background-color: #b0c4b1;
+  border-radius: 15px;
+  margin-left: 290px;
+  margin-right: 290px;
+  padding-bottom: 2px;
+  padding-top: 2px;
+}
+
+.info {
+  background-color: #edede9;
+  border-radius: 15px;
+  margin-left: 50px;
+  margin-right: 50px;
+}
